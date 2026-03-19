@@ -1,0 +1,1021 @@
+{
+  // appearance conf
+  "editor.fontFamily": "'FantasqueSansM Nerd Font Mono', 'JetBrainsMono Nerd Font'",
+  "editor.fontSize": 17,
+  "editor.fontLigatures": true,
+  "workbench.colorTheme": "One Dark Pro Darker",
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.minimap.enabled": false,
+  "workbench.tips.enabled": false,
+  "breadcrumbs.enabled": false,
+  "workbench.startupEditor": "none",
+  "workbench.editor.showTabs": "single",
+  "window.commandCenter": false,
+  "window.density.editorTabHeight": "compact",
+  "window.menuBarVisibility": "compact",
+  "workbench.layoutControl.enabled": false,
+  "window.restoreWindows": "none",
+  "editor.lineNumbers": "relative",
+  "editor.cursorSurroundingLines": 8,
+  "editor.rulers": [80, 120],
+  "workbench.sideBar.location": "right",
+  "editor.bracketPairColorization.enabled": true,
+  "gitlens.launchpad.indicator.enabled": false,
+  // background
+  "background.enabled": true,
+  "background.editor": {
+    "useFront": true,
+    "style": {
+      "background-position": "top",
+      "background-size": "cover",
+      "opacity": 0.1
+    },
+    "images": [
+      "file:///home/gargujjwal/Pictures/Wallpaper/anime/Naruto/946085_Naruto.png",
+      "file:///home/gargujjwal/Pictures/Wallpaper/anime/Jujutsu Kaisen/1134110_Jujutsu Kaisen.jpg",
+      "file:///home/gargujjwal/Pictures/Wallpaper/waifu/girl_watching_sunset_drawing-wallpaper-3840x2160_slideshow.jpg",
+      "file:///home/gargujjwal/Pictures/Wallpaper/waifu/through_the_rain_anime_girl_walk-wallpaper-3840x2160.jpg",
+      "file:///home/gargujjwal/Pictures/Wallpaper/waifu/warrior_in_the_rain-wallpaper-3840x2160_slideshow.jpg"
+    ],
+    "interval": 3600, // 1 hour
+    "random": true
+  },
+  // zenmode conf
+  "zenMode.centerLayout": false,
+  "zenMode.hideLineNumbers": false,
+  "zenMode.showTabs": "single",
+
+  // profile conf
+  "window.newWindowProfile": "Default",
+
+  // explorer conf
+  "explorer.confirmDelete": false,
+  "material-icon-theme.hidesExplorerArrows": true,
+  "workbench.tree.indent": 8,
+  "explorer.compactFolders": false,
+  "explorer.confirmDragAndDrop": false,
+  "window.customTitleBarVisibility": "never",
+
+  // files conf
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+
+  // editor behaviour conf
+  "editor.snippetSuggestions": "top",
+  "editor.largeFileOptimizations": true,
+  "editor.linkedEditing": true,
+  "editor.detectIndentation": true,
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnSaveMode": "file",
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "always",
+    "source.fixAll": "always"
+  },
+
+  // security conf
+  "security.workspace.trust.untrustedFiles": "open",
+
+  // language specific conf
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnType": true,
+    "editor.wordBasedSuggestions": "off"
+  },
+  "[xml]": {
+    "editor.defaultFormatter": "redhat.vscode-xml"
+  },
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java"
+  },
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "[lua]": {
+    "editor.defaultFormatter": "sumneko.lua"
+  },
+  "Lua.runtime.version": "LuaJIT",
+  "Lua.workspace.library": ["${3rd}/luv/library", "${3rd}/vim-runtime"],
+  "Lua.diagnostics.globals": ["vim", "use", "require"],
+  "Lua.workspace.checkThirdParty": false,
+
+  // prettier conf
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // project manager conf
+  "projectManager.sortList": "Recent",
+
+  // speed optimization
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/node_modules/**": true,
+    "**/dist/**": true,
+    "**/build/**": true,
+    "**/target/**": true,
+    "**/__pycache__/**": true
+  },
+  "search.exclude": {
+    "**/.git/objects/**": true,
+    "**/node_modules/**": true,
+    "**/dist/**": true,
+    "**/build/**": true,
+    "**/target/**": true,
+    "**/__pycache__/**": true,
+    "**/bower_components": true,
+    "**/*.code-search": true
+  },
+  // Jupyter/Notebook specific settings
+  "notebook.lineNumbers": "on",
+  "notebook.cellToolbarLocation": {
+    "default": "right",
+    "jupyter-notebook": "left"
+  },
+  "notebook.showCellStatusBar": "visibleAfterExecute",
+  "notebook.diff.ignoreMetadata": true,
+  "notebook.diff.ignoreOutputs": true,
+  "notebook.outline.showCodeCells": true,
+  "notebook.breadcrumbs.showCodeCells": true,
+  "notebook.scrolling.revealNextCellOnExecute": "fullCell",
+  "notebook.consolidatedRunButton": false,
+  "notebook.insertToolbarLocation": "both",
+  "notebook.compactView": false,
+  "notebook.globalToolbar": true,
+  "notebook.stickyScroll.enabled": false,
+  "notebook.output.textLineLimit": 100,
+  "notebook.output.scrolling": true,
+  // Jupyter extension settings
+  "jupyter.askForKernelRestart": false,
+  "jupyter.interactiveWindow.textEditor.executeSelection": true,
+  "jupyter.generateSVGPlots": true,
+  "jupyter.themeMatplotlibPlots": true,
+  "jupyter.widgetScriptSources": ["jsdelivr.com", "unpkg.com"],
+  "jupyter.pylintEnabled": false,
+  "jupyter.runStartupCommands": ["%load_ext autoreload", "%autoreload 2"],
+  "jupyter.interactiveWindow.creationMode": "single",
+  "jupyter.interactiveWindow.viewColumn": "secondGroup",
+  "jupyter.variableQueries": [
+    {
+      "language": "python",
+      "query": "_type = type(${variable})\n_str_type = str(_type)\nif 'pandas' in _str_type:\n    print(${variable}.shape)\nelif 'numpy' in _str_type:\n    print(${variable}.shape)\nelse:\n    print(_str_type)",
+      "parseExpr": "'(\\d+,[ ]?\\d*,?[ ]?\\d*)'"
+    }
+  ],
+  // Improve notebook rendering performance
+  "notebook.experimental.useMarkdownRenderer": true,
+  "notebook.experimental.enableProfilePicker": true,
+  // Language-specific notebook settings
+  "[jupyter]": {
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": false
+    }
+  },
+
+  // vscodevim conf
+  "keyboard.dispatch": "keyCode", // necessary for capslock to work as esc in vscode
+  "vim.leader": "<space>",
+  "vim.showmodename": true,
+  "vim.sneak": true,
+  "vim.surround": true,
+  "vim.sneakUseIgnorecaseAndSmartcase": true,
+  "vim.easymotion": true,
+  "vim.ignorecase": true,
+  "vim.useSystemClipboard": true,
+  "vim.hlsearch": true,
+  "vim.incsearch": true,
+  "vim.useCtrlKeys": true,
+  // vscodevim appearance settings
+  "vim.smartRelativeLine": true,
+  "vim.highlightedyank.enable": true,
+  "vim.highlightedyank.duration": 150,
+  "vim.statusBarColorControl": true,
+  // Status bar colors
+  "vim.statusBarColors.normal": [
+    "#1e222a", // Deep gray-blue
+    "#61afef" // Soft blue
+  ],
+  "vim.statusBarColors.insert": [
+    "#1e222a", // Deep gray-blue
+    "#98c379" // Vibrant green
+  ],
+  "vim.statusBarColors.visual": [
+    "#1e222a", // Deep gray-blue
+    "#c678dd" // Soft purple
+  ],
+  "vim.statusBarColors.visualblock": [
+    "#1e222a", // Deep gray-blue
+    "#e5c07b" // Warm yellow
+  ],
+  "vim.statusBarColors.commandlineinprogress": [
+    "#1e222a", // Deep gray-blue
+    "#d19a66" // Muted orange
+  ],
+  "vim.statusBarColors.searchinprogressmode": [
+    "#1e222a", // Deep gray-blue
+    "#e06c75" // Soft red
+  ],
+  "vim.statusBarColors.surroundinputmode": [
+    "#1e222a", // Deep gray-blue
+    "#56b6c2" // Cyan
+  ],
+  "vim.searchHighlightColor": "#3E4451", // Dark gray-blue background for search matches
+  "vim.searchHighlightTextColor": "#E5C07B", // Muted yellow text color for search matches
+  "vim.searchMatchColor": "#4B5363", // Slightly lighter gray-blue for the current search match
+  "vim.searchMatchTextColor": "#61AFEF", // Soft blue text color for the current search match
+  "workbench.colorCustomizations": {
+    "statusBar.background": "#1e222a",
+    "statusBar.noFolderBackground": "#1e222a",
+    "statusBar.debuggingBackground": "#1e222a",
+    "statusBar.foreground": "#61afef",
+    "statusBar.debuggingForeground": "#61afef"
+  },
+  // vspacecode conf
+  "vim.normalModeKeyBindingsNonRecursive": [
+    { "before": ["<space>"], "commands": ["vspacecode.space"] },
+    // vim-easymotion (char search)
+    { "before": ["s"], "after": ["<leader>", "<leader>", "s"] },
+    { "before": ["S"], "after": ["<leader>", "<leader>", "s"] },
+    {
+      "before": [","],
+      "commands": [
+        "vspacecode.space",
+        { "command": "whichkey.triggerKey", "args": "m" }
+      ]
+    },
+    { "before": ["L"], "commands": ["workbench.action.nextEditor"] },
+    { "before": ["H"], "commands": ["workbench.action.previousEditor"] },
+    { "before": ["[", "d"], "commands": ["editor.action.marker.prev"] },
+    { "before": ["]", "d"], "commands": ["editor.action.marker.next"] },
+    {
+      "before": ["g", "d"],
+      "commands": ["editor.action.revealDefinition"]
+    },
+    {
+      "before": ["g", "p", "d"],
+      "commands": ["editor.action.peekDefinition"]
+    },
+    {
+      "before": ["g", "I"],
+      "commands": ["editor.action.goToImplementation"]
+    },
+    {
+      "before": ["g", "p", "I"],
+      "commands": ["editor.action.peekImplementation"]
+    },
+    {
+      "before": ["g", "D"],
+      "commands": ["editor.action.revealDeclaration"]
+    },
+    { "before": ["g", "r"], "commands": ["editor.action.goToReferences"] },
+    {
+      "before": ["g", "R"],
+      "commands": ["references-view.findReferences"]
+    },
+    {
+      "before": ["g", "t"],
+      "commands": ["editor.action.goToTypeDefinition"]
+    },
+    {
+      "before": ["g", "p", "t"],
+      "commands": ["editor.action.peekTypeDefinition"]
+    },
+    {
+      "before": ["g", "L"],
+      "commands": ["workbench.actions.view.problems"]
+    }
+  ],
+  "vim.visualModeKeyBindingsNonRecursive": [
+    { "before": ["<space>"], "commands": ["vspacecode.space"] },
+    {
+      "before": [","],
+      "commands": [
+        "vspacecode.space",
+        { "command": "whichkey.triggerKey", "args": "m" }
+      ]
+    },
+    { "before": [">"], "commands": ["editor.action.indentLines"] },
+    { "before": ["<"], "commands": ["editor.action.outdentLines"] }
+  ],
+  "whichkey.delay": 150,
+  "vspacecode.bindingOverrides": [
+    {
+      "keys": "c",
+      "name": "Code Actions",
+      "type": "bindings",
+      "bindings": [
+        {
+          "key": "f",
+          "name": "[F]ormat the code",
+          "type": "command",
+          "command": "editor.action.formatDocument"
+        },
+        {
+          "key": "a",
+          "name": "Quick Fix",
+          "type": "command",
+          "icon": "lightbulb-autofix",
+          "command": "editor.action.quickFix"
+        },
+        {
+          "key": "s",
+          "name": "Go to Symbol",
+          "type": "command",
+          "command": "workbench.action.gotoSymbol"
+        },
+        {
+          "key": "r",
+          "name": "Rename object",
+          "type": "command",
+          "icon": "lightbulb-autofix",
+          "command": "editor.action.rename"
+        },
+        {
+          "key": "o",
+          "name": "Organize Imports",
+          "type": "command",
+          "icon": "lightbulb-autofix",
+          "command": "editor.action.organizeImports"
+        }
+      ]
+    },
+    // file keybindings
+    {
+      "keys": "f.f",
+      "name": "[F]ind [F]ile",
+      "type": "command",
+      "command": "workbench.action.quickOpen"
+    },
+    {
+      "keys": ";",
+      "name": "[F]ind [F]ile",
+      "type": "command",
+      "command": "workbench.action.quickOpen"
+    },
+    {
+      "keys": "e",
+      "name": "File Browser",
+      "type": "command",
+      "command": "file-browser.open"
+    },
+    // find buffer
+    {
+      "keys": "f.b",
+      "name": "[F]ind [B]uffer",
+      "icon": "files",
+      "type": "command",
+      "command": "workbench.action.showAllEditorsByMostRecentlyUsed"
+    },
+    {
+      "keys": "b.f",
+      "name": "[F]ind [B]uffer",
+      "icon": "files",
+      "type": "command",
+      "command": "workbench.action.showAllEditorsByMostRecentlyUsed"
+    },
+    {
+      "keys": "b.o",
+      "name": "Close All Editors",
+      "icon": "close",
+      "type": "command",
+      "command": "workbench.action.closeOtherEditors"
+    },
+    // git keybindings
+    {
+      "keys": "g.g",
+      "name": "Opens Lazygit",
+      "icons": "git-branch",
+      "type": "command",
+      "command": "lazygit.openLazygit"
+    },
+    {
+      "keys": "l",
+      "name": "Opens Extensions",
+      "type": "command",
+      "command": "workbench.view.extensions"
+    },
+    // window keybindings
+    {
+      "keys": "W",
+      "name": "Window",
+      "type": "bindings",
+      "bindings": [
+        {
+          "key": "v",
+          "name": "Vertical Split",
+          "type": "command",
+          "command": "workbench.action.splitEditorRight"
+        },
+        {
+          "key": "h",
+          "name": "Horizontal Split",
+          "type": "command",
+          "command": "workbench.action.splitEditorDown"
+        }
+      ]
+    },
+
+    // project keybindings
+    {
+      "keys": "p.l",
+      "name": "+Switch project",
+      "type": "command",
+      "command": "projectManager.listProjects"
+    },
+    {
+      "keys": "p.p",
+      "name": "+Switch project",
+      "icon": "project",
+      "type": "command",
+      "command": "projectManager.listProjects"
+    },
+    {
+      "keys": "a",
+      "name": "AI",
+      "icons": "robot",
+      "type": "bindings",
+      "bindings": [
+        {
+          "key": "a",
+          "name": "Open Copilot Chat",
+          "type": "command",
+          "command": "workbench.panel.chat.view.copilot.focus"
+        }
+      ]
+    },
+    {
+      "keys": "j",
+      "name": "Jupyter/Notebooks",
+      "icon": "notebook",
+      "type": "bindings",
+      "bindings": [
+        // Execution Commands
+        {
+          "key": "j",
+          "name": "Execute Cell",
+          "icon": "run",
+          "type": "command",
+          "command": "notebook.cell.execute"
+        },
+        {
+          "key": "enter",
+          "name": "Execute and Select Below",
+          "icon": "run-below",
+          "type": "command",
+          "command": "notebook.cell.executeAndSelectBelow"
+        },
+        {
+          "key": "shift+enter",
+          "name": "Execute and Insert Below",
+          "icon": "run-below",
+          "type": "command",
+          "command": "notebook.cell.executeAndInsertBelow"
+        },
+        {
+          "key": "a",
+          "name": "Run All Cells",
+          "icon": "run-all",
+          "type": "command",
+          "command": "notebook.execute"
+        },
+        {
+          "key": "A",
+          "name": "Run All Above",
+          "icon": "run-above",
+          "type": "command",
+          "command": "notebook.cell.executeCellsAbove"
+        },
+        {
+          "key": "b",
+          "name": "Run All Below",
+          "icon": "run-below",
+          "type": "command",
+          "command": "notebook.cell.executeCellAndBelow"
+        },
+
+        // Navigation
+        {
+          "key": "n",
+          "name": "Navigation",
+          "icon": "arrow-both",
+          "type": "bindings",
+          "bindings": [
+            {
+              "key": "j",
+              "name": "Focus Next Cell",
+              "icon": "arrow-down",
+              "type": "command",
+              "command": "notebook.focusNextEditor"
+            },
+            {
+              "key": "k",
+              "name": "Focus Previous Cell",
+              "icon": "arrow-up",
+              "type": "command",
+              "command": "notebook.focusPreviousEditor"
+            },
+            {
+              "key": "t",
+              "name": "Focus Top",
+              "icon": "arrow-up",
+              "type": "command",
+              "command": "notebook.focusTop"
+            },
+            {
+              "key": "b",
+              "name": "Focus Bottom",
+              "icon": "arrow-down",
+              "type": "command",
+              "command": "notebook.focusBottom"
+            },
+            {
+              "key": "g",
+              "name": "Go to Cell",
+              "icon": "go-to-file",
+              "type": "command",
+              "command": "notebook.goToCell"
+            }
+          ]
+        },
+
+        // Cell Operations
+        {
+          "key": "c",
+          "name": "Cell Operations",
+          "icon": "layout",
+          "type": "bindings",
+          "bindings": [
+            {
+              "key": "a",
+              "name": "Insert Code Above",
+              "icon": "add",
+              "type": "command",
+              "command": "notebook.cell.insertCodeCellAbove"
+            },
+            {
+              "key": "b",
+              "name": "Insert Code Below",
+              "icon": "add",
+              "type": "command",
+              "command": "notebook.cell.insertCodeCellBelow"
+            },
+            {
+              "key": "A",
+              "name": "Insert Markdown Above",
+              "icon": "markdown",
+              "type": "command",
+              "command": "notebook.cell.insertMarkdownCellAbove"
+            },
+            {
+              "key": "B",
+              "name": "Insert Markdown Below",
+              "icon": "markdown",
+              "type": "command",
+              "command": "notebook.cell.insertMarkdownCellBelow"
+            },
+            {
+              "key": "d",
+              "name": "Delete Cell",
+              "icon": "trash",
+              "type": "command",
+              "command": "notebook.cell.delete"
+            },
+            {
+              "key": "x",
+              "name": "Cut Cell",
+              "icon": "clippy",
+              "type": "command",
+              "command": "notebook.cell.cut"
+            },
+            {
+              "key": "c",
+              "name": "Copy Cell",
+              "icon": "copy",
+              "type": "command",
+              "command": "notebook.cell.copy"
+            },
+            {
+              "key": "v",
+              "name": "Paste Cell Below",
+              "icon": "clippy",
+              "type": "command",
+              "command": "notebook.cell.pasteBelow"
+            },
+            {
+              "key": "V",
+              "name": "Paste Cell Above",
+              "icon": "clippy",
+              "type": "command",
+              "command": "notebook.cell.pasteAbove"
+            },
+            {
+              "key": "u",
+              "name": "Undo Cell Action",
+              "icon": "discard",
+              "type": "command",
+              "command": "notebook.undo"
+            },
+            {
+              "key": "r",
+              "name": "Redo Cell Action",
+              "icon": "redo",
+              "type": "command",
+              "command": "notebook.redo"
+            }
+          ]
+        },
+
+        // Cell Type Conversion
+        {
+          "key": "t",
+          "name": "Transform Cell Type",
+          "icon": "symbol-misc",
+          "type": "bindings",
+          "bindings": [
+            {
+              "key": "c",
+              "name": "To Code",
+              "icon": "code",
+              "type": "command",
+              "command": "notebook.cell.changeToCode"
+            },
+            {
+              "key": "m",
+              "name": "To Markdown",
+              "icon": "markdown",
+              "type": "command",
+              "command": "notebook.cell.changeToMarkdown"
+            },
+            {
+              "key": "r",
+              "name": "To Raw",
+              "icon": "file-text",
+              "type": "command",
+              "command": "notebook.cell.changeToRaw"
+            }
+          ]
+        },
+
+        // Output Management
+        {
+          "key": "o",
+          "name": "Output",
+          "icon": "output",
+          "type": "bindings",
+          "bindings": [
+            {
+              "key": "c",
+              "name": "Clear Cell Output",
+              "icon": "clear-all",
+              "type": "command",
+              "command": "notebook.cell.clearOutputs"
+            },
+            {
+              "key": "a",
+              "name": "Clear All Outputs",
+              "icon": "clear-all",
+              "type": "command",
+              "command": "notebook.clearAllCellsOutputs"
+            },
+            {
+              "key": "t",
+              "name": "Toggle Output",
+              "icon": "eye",
+              "type": "command",
+              "command": "notebook.cell.toggleOutputCollapse"
+            },
+            {
+              "key": "T",
+              "name": "Toggle All Outputs",
+              "icon": "eye",
+              "type": "command",
+              "command": "notebook.toggleAllCellsOutputCollapse"
+            },
+            {
+              "key": "s",
+              "name": "Toggle Scrolling",
+              "icon": "fold-down",
+              "type": "command",
+              "command": "notebook.cell.toggleOutputScrolling"
+            }
+          ]
+        },
+
+        // Kernel Operations
+        {
+          "key": "k",
+          "name": "Kernel",
+          "icon": "server-process",
+          "type": "bindings",
+          "bindings": [
+            {
+              "key": "r",
+              "name": "Restart Kernel",
+              "icon": "debug-restart",
+              "type": "command",
+              "command": "jupyter.restartkernel"
+            },
+            {
+              "key": "i",
+              "name": "Interrupt Kernel",
+              "icon": "debug-stop",
+              "type": "command",
+              "command": "jupyter.interruptkernel"
+            },
+            {
+              "key": "R",
+              "name": "Restart & Run All",
+              "icon": "debug-restart",
+              "type": "command",
+              "command": "jupyter.restartkernelandrunallcells"
+            },
+            {
+              "key": "s",
+              "name": "Select Kernel",
+              "icon": "server",
+              "type": "command",
+              "command": "notebook.selectKernel"
+            },
+            {
+              "key": "c",
+              "name": "Clear Kernel State",
+              "icon": "clear-all",
+              "type": "command",
+              "command": "jupyter.clearallcells"
+            }
+          ]
+        },
+
+        // Cell Movement
+        {
+          "key": "m",
+          "name": "Move Cell",
+          "icon": "move",
+          "type": "bindings",
+          "bindings": [
+            {
+              "key": "j",
+              "name": "Move Down",
+              "icon": "arrow-down",
+              "type": "command",
+              "command": "notebook.cell.moveDown"
+            },
+            {
+              "key": "k",
+              "name": "Move Up",
+              "icon": "arrow-up",
+              "type": "command",
+              "command": "notebook.cell.moveUp"
+            },
+            {
+              "key": "s",
+              "name": "Split Cell",
+              "icon": "split-horizontal",
+              "type": "command",
+              "command": "notebook.cell.split"
+            },
+            {
+              "key": "m",
+              "name": "Merge Selected",
+              "icon": "merge",
+              "type": "command",
+              "command": "notebook.cell.joinSelected"
+            }
+          ]
+        },
+
+        // Selection
+        {
+          "key": "s",
+          "name": "Selection",
+          "icon": "selection",
+          "type": "bindings",
+          "bindings": [
+            {
+              "key": "a",
+              "name": "Select All Cells",
+              "icon": "select-all",
+              "type": "command",
+              "command": "notebook.selectAll"
+            },
+            {
+              "key": "j",
+              "name": "Extend Selection Below",
+              "icon": "arrow-down",
+              "type": "command",
+              "command": "notebook.cell.selectBelow"
+            },
+            {
+              "key": "k",
+              "name": "Extend Selection Above",
+              "icon": "arrow-up",
+              "type": "command",
+              "command": "notebook.cell.selectAbove"
+            }
+          ]
+        },
+
+        // View Options
+        {
+          "key": "v",
+          "name": "View",
+          "icon": "eye",
+          "type": "bindings",
+          "bindings": [
+            {
+              "key": "l",
+              "name": "Toggle Line Numbers",
+              "icon": "list-ordered",
+              "type": "command",
+              "command": "notebook.toggleLineNumbers"
+            },
+            {
+              "key": "b",
+              "name": "Toggle Breadcrumbs",
+              "icon": "symbol-namespace",
+              "type": "command",
+              "command": "breadcrumbs.toggle"
+            },
+            {
+              "key": "s",
+              "name": "Toggle Status Bar",
+              "icon": "layout-statusbar",
+              "type": "command",
+              "command": "workbench.action.toggleStatusbarVisibility"
+            },
+            {
+              "key": "o",
+              "name": "Outline",
+              "icon": "list-tree",
+              "type": "command",
+              "command": "outline.focus"
+            },
+            {
+              "key": "v",
+              "name": "Variables View",
+              "icon": "variable",
+              "type": "command",
+              "command": "jupyter.showDataViewer"
+            }
+          ]
+        },
+
+        // Export Options
+        {
+          "key": "e",
+          "name": "Export",
+          "icon": "export",
+          "type": "bindings",
+          "bindings": [
+            {
+              "key": "h",
+              "name": "Export as HTML",
+              "icon": "file-code",
+              "type": "command",
+              "command": "jupyter.exportnotebookas"
+            },
+            {
+              "key": "p",
+              "name": "Export as PDF",
+              "icon": "file-pdf",
+              "type": "command",
+              "command": "jupyter.exportnotebookaspdf"
+            },
+            {
+              "key": "s",
+              "name": "Export as Python Script",
+              "icon": "file-code",
+              "type": "command",
+              "command": "jupyter.exportpythonscript"
+            },
+            {
+              "key": "i",
+              "name": "Export as Interactive Python",
+              "icon": "file-code",
+              "type": "command",
+              "command": "jupyter.exportpythonscriptinteractive"
+            }
+          ]
+        },
+
+        // Debug
+        {
+          "key": "d",
+          "name": "Debug",
+          "icon": "debug",
+          "type": "bindings",
+          "bindings": [
+            {
+              "key": "d",
+              "name": "Debug Cell",
+              "icon": "debug-alt",
+              "type": "command",
+              "command": "jupyter.debugcell"
+            },
+            {
+              "key": "s",
+              "name": "Step Into",
+              "icon": "debug-step-into",
+              "type": "command",
+              "command": "jupyter.debugstepinto"
+            },
+            {
+              "key": "c",
+              "name": "Continue",
+              "icon": "debug-continue",
+              "type": "command",
+              "command": "jupyter.debugcontinue"
+            },
+            {
+              "key": "q",
+              "name": "Stop Debugging",
+              "icon": "debug-stop",
+              "type": "command",
+              "command": "jupyter.debugstop"
+            }
+          ]
+        },
+
+        // Quick Actions
+        {
+          "key": "q",
+          "name": "Quick Actions",
+          "icon": "zap",
+          "type": "bindings",
+          "bindings": [
+            {
+              "key": "f",
+              "name": "Format Cell",
+              "icon": "symbol-misc",
+              "type": "command",
+              "command": "editor.action.formatDocument"
+            },
+            {
+              "key": "r",
+              "name": "Rename Variable",
+              "icon": "symbol-variable",
+              "type": "command",
+              "command": "editor.action.rename"
+            },
+            {
+              "key": "i",
+              "name": "Import Suggestions",
+              "icon": "lightbulb-autofix",
+              "type": "command",
+              "command": "editor.action.organizeImports"
+            }
+          ]
+        }
+      ]
+    },
+    // disabled keybindings
+    { "keys": "!", "position": "-1" }, // opens terminal
+    { "keys": "\"", "position": "-1" }, // opens new external terminal
+    { "keys": "$", "position": "-1" }, // Run Recent Command in Terminal
+    { "keys": "'", "position": "-1" }, // Show terminal
+    { "keys": "b.P", "position": "-1" }, // Paste clipboard to buffer
+    { "keys": "b.N", "position": "-1" }, // +New Buffer
+    { "keys": "f.i", "position": "-1" }, // +File Indentation
+    // { "keys": "h", "position": "-1" }, // help
+    // { "keys": "j", "position": "-1" }, // remove Jump menu
+    // { "keys": "j.+", "position": "-1" }, // Format buffer
+    // { "keys": "j.j", "position": "-1" }, // Jump
+    // { "keys": "j.=", "position": "-1" }, // Format region or buffer
+    // { "keys": "j.i", "position": "-1" }, // Jump: to symbol
+    // { "keys": "j.I", "position": "-1" }, // Jump to symbol
+    // { "keys": "j.l", "position": "-1" }, // Jump to line
+    // { "keys": "j.n", "position": "-1" }, // Jump: Split new line
+    // { "keys": "j.v", "position": "-1" }, // Jump: to outline variable
+    // { "keys": "j.w", "position": "-1" }, // Jump: to word
+    { "keys": "g.b", "position": "-1" }, // Git: Blame
+    { "keys": "g.c", "position": "-1" }, // Git: Clone repo
+    { "keys": "g.i", "position": "-1" }, // Git: Initialize Repository
+    // { "keys": "g.s", "position": "-1" }, // Git: Status
+    { "keys": "g.S", "position": "-1" }, // Git: Stage File
+    { "keys": "g.U", "position": "-1" }, // Git: Unstage File
+    { "keys": "g.f", "position": "-1" } // Git: +File Menu
+  ],
+
+  // data sharing permissions
+  "redhat.telemetry.enabled": true,
+
+  // spelling conf
+  "cSpell.diagnosticLevel": "Hint", // or "Information" or "Off"
+  "cSpell.userWords": ["Garg", "gargujjwal", "nvim", "Ujjwal", "ujjwalgarg"],
+  "workbench.activityBar.location": "hidden",
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "vscode_custom_css.imports": [
+    "file:///home/gargujjwal/.vscode/extensions/brandonkirbyson.vscode-animations-2.0.7/dist/updateHandler.js"
+  ],
+  "python.analysis.typeCheckingMode": "standard",
+  "jupyter.interactiveWindow.textEditor.autoMoveToNextCell": true,
+  "jupyter.interactiveWindow.textEditor.autoAddNewCell": true,
+  "jupyter.interactiveWindow.cellMarker.default": "# %%",
+  "window.zoomLevel": 1,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  }
+}

@@ -1,0 +1,496 @@
+[
+  {
+    "key": "enter",
+    "command": "vim.remap",
+    "when": "editorTextFocus && vim.mode == 'Normal'",
+    "args": {
+      "after": [
+        "<Esc>",
+        ":",
+        "n",
+        "o",
+        "h",
+        "l",
+        "s",
+        "e",
+        "a",
+        "r",
+        "c",
+        "h",
+        "<CR>",
+        "j"
+      ]
+    }
+  },
+
+  // close all panels with `escape`
+  {
+    "key": "escape",
+    "command": "workbench.action.closePanel",
+    "when": "panelFocus"
+  },
+  {
+    "key": "escape",
+    "command": "workbench.action.togglePanel",
+    "when": "panelFocus"
+  },
+  {
+    "key": "escape",
+    "command": "workbench.action.closeAuxiliaryBar",
+    "when": "auxiliaryBarFocus"
+  },
+  {
+    "key": "escape",
+    "command": "workbench.action.closeSidebar",
+    "when": "sideBarFocus"
+  },
+
+  // file-browser
+  {
+    "key": "ctrl+a",
+    "command": "-file-browser.actions",
+    "when": "inFileBrowser"
+  },
+  {
+    "key": "ctrl+o",
+    "command": "file-browser.actions",
+    "when": "inFileBrowser"
+  },
+  {
+    "key": "ctrl+j",
+    "command": "workbench.action.quickOpenSelectNext",
+    "when": "inQuickOpen && inFileBrowser"
+  },
+  {
+    "key": "ctrl+k",
+    "command": "workbench.action.quickOpenSelectPrevious",
+    "when": "inQuickOpen && inFileBrowser"
+  },
+
+  // explorer settings
+  {
+    "key": "a",
+    "command": "workbench.files.action.createFileFromExplorer",
+    "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
+  },
+  {
+    "key": "f",
+    "command": "workbench.files.action.createFolderFromExplorer",
+    "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
+  },
+  {
+    "key": "c",
+    "command": "filesExplorer.copy",
+    "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
+  },
+  {
+    "key": "x",
+    "command": "filesExplorer.cut",
+    "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
+  },
+  {
+    "key": "p",
+    "command": "filesExplorer.paste",
+    "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
+  },
+  {
+    "key": "d",
+    "command": "moveFileToTrash",
+    "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
+  },
+  {
+    "key": "r",
+    "command": "renameFile",
+    "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
+  },
+  {
+    "key": "g y",
+    "command": "copyFilePath",
+    "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
+  },
+  {
+    "key": "y",
+    "command": "copyRelativeFilePath",
+    "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
+  },
+
+  // vim keybindings
+  {
+    "key": "/",
+    "command": "fuzzySearch.activeTextEditor",
+    "when": "editorTextFocus && vim.active && vim.mode == 'Normal' && !vim.operatorPendingMode"
+  },
+  {
+    "key": "/",
+    "command": "fuzzySearch.activeTextEditorWithCurrentSelection",
+    "when": "editorTextFocus && vim.active && vim.mode == 'Visual' && !vim.operatorPendingMode"
+  },
+
+  // Navigate between window groups
+  {
+    "key": "ctrl+h",
+    "command": "workbench.action.navigateLeft",
+    "when": "!inQuickOpen && !suggestWidgetVisible && !parameterHintsVisible && !isInDiffEditor"
+  },
+  {
+    "key": "ctrl+j",
+    "command": "workbench.action.navigateDown",
+    "when": "!codeActionMenuVisible && !inQuickOpen && !suggestWidgetVisible && !parameterHintsVisible"
+  },
+  {
+    "key": "ctrl+k",
+    "command": "workbench.action.navigateUp",
+    "when": "!codeActionMenuVisible && !inQuickOpen && !suggestWidgetVisible && !parameterHintsVisible"
+  },
+  {
+    "key": "ctrl+l",
+    "command": "workbench.action.navigateRight",
+    "when": "!codeActionMenuVisible && !inQuickOpen && !suggestWidgetVisible && !parameterHintsVisible && !isInDiffEditor"
+  },
+
+  // Quick Navigation for diff view
+  {
+    "key": "ctrl+h",
+    "command": "workbench.action.compareEditor.focusSecondarySide",
+    "when": "isInDiffEditor && !isInDiffLeftEditor"
+  },
+  {
+    "key": "ctrl+h",
+    "command": "workbench.action.navigateLeft",
+    "when": "isInDiffEditor && isInDiffLeftEditor"
+  },
+  {
+    "key": "ctrl+l",
+    "command": "workbench.action.compareEditor.focusPrimarySide",
+    "when": "isInDiffEditor && isInDiffLeftEditor"
+  },
+  {
+    "key": "ctrl+l",
+    "command": "workbench.action.navigateRight",
+    "when": "isInDiffEditor && !isInDiffLeftEditor"
+  },
+
+  // Hovering Keybindings
+  {
+    "key": "shift-k",
+    "command": "editor.action.showHover",
+    "when": "vim.mode == 'Normal' && editorTextFocus"
+  },
+  {
+    "key": "k",
+    "command": "editor.action.scrollUpHover",
+    "when": "editorHoverFocused"
+  },
+  {
+    "key": "j",
+    "command": "editor.action.scrollDownHover",
+    "when": "editorHoverFocused"
+  },
+  {
+    "key": "ctrl+j",
+    "command": "editor.action.pageDownHover",
+    "when": "editorHoverFocused"
+  },
+  {
+    "key": "ctrl+k",
+    "command": "editor.action.pageUpHover",
+    "when": "editorHoverFocused"
+  },
+  {
+    "key": "ctrl+j",
+    "command": "showNextParameterHint",
+    "when": "editorFocus && parameterHintsMultipleSignatures && parameterHintsVisible"
+  },
+  {
+    "key": "ctrl+k",
+    "command": "showPrevParameterHint",
+    "when": "editorFocus && parameterHintsMultipleSignatures && parameterHintsVisible"
+  },
+  {
+    "key": "l",
+    "command": "editor.action.scrollRightHover",
+    "when": "editorHoverFocused"
+  },
+  {
+    "key": "h",
+    "command": "editor.action.scrollLeftHover",
+    "when": "editorHoverFocused"
+  },
+
+  // Trigger vspacecode in various scenarios
+  // 1. in empty editor group
+  {
+    "key": "space",
+    "command": "vspacecode.space",
+    "when": "activeEditorGroupEmpty && focusedView == '' && !whichkeyActive && !inputFocus"
+  },
+  // Trigger vspacecode when sidebar is in focus
+  {
+    "key": "space",
+    "command": "vspacecode.space",
+    "when": "sideBarFocus && !inputFocus && !whichkeyActive"
+  },
+
+  // Keybindings required for edamagit
+  // https://github.com/kahole/edamagit#vim-support-vscodevim
+  {
+    "key": "tab",
+    "command": "extension.vim_tab",
+    "when": "editorTextFocus && vim.active && !inDebugRepl && vim.mode != 'Insert' && editorLangId != 'magit'"
+  },
+  {
+    "key": "tab",
+    "command": "-extension.vim_tab",
+    "when": "editorTextFocus && vim.active && !inDebugRepl && vim.mode != 'Insert'"
+  },
+  {
+    "key": "x",
+    "command": "magit.discard-at-point",
+    "when": "editorTextFocus && editorLangId == 'magit' && vim.mode =~ /^(?!SearchInProgressMode|CommandlineInProgress).*$/"
+  },
+  { "key": "k", "command": "-magit.discard-at-point" },
+  {
+    "key": "-",
+    "command": "magit.reverse-at-point",
+    "when": "editorTextFocus && editorLangId == 'magit' && vim.mode =~ /^(?!SearchInProgressMode|CommandlineInProgress).*$/"
+  },
+  { "key": "v", "command": "-magit.reverse-at-point" },
+  {
+    "key": "shift+-",
+    "command": "magit.reverting",
+    "when": "editorTextFocus && editorLangId == 'magit' && vim.mode =~ /^(?!SearchInProgressMode|CommandlineInProgress).*$/"
+  },
+  { "key": "shift+v", "command": "-magit.reverting" },
+  {
+    "key": "shift+o",
+    "command": "magit.resetting",
+    "when": "editorTextFocus && editorLangId == 'magit' && vim.mode =~ /^(?!SearchInProgressMode|CommandlineInProgress).*$/"
+  },
+  { "key": "shift+x", "command": "-magit.resetting" },
+  { "key": "x", "command": "-magit.reset-mixed" },
+  { "key": "ctrl+u x", "command": "-magit.reset-hard" },
+  // Extra ref menu support for edamagit with the key "y"
+  // Cannot be added to package.json because keybinding replacements
+  { "key": "y", "command": "-magit.show-refs" },
+  {
+    "key": "y",
+    "command": "vspacecode.showMagitRefMenu",
+    "when": "editorTextFocus && editorLangId == 'magit' && vim.mode == 'Normal'"
+  },
+  // Extra refresh menu support for edamagit with the key "g"
+  {
+    "key": "g",
+    "command": "-magit.refresh",
+    "when": "editorTextFocus && editorLangId == 'magit' && vim.mode =~ /^(?!SearchInProgressMode|CommandlineInProgress).*$/"
+  },
+  {
+    "key": "g",
+    "command": "vspacecode.showMagitRefreshMenu",
+    "when": "editorTextFocus && editorLangId == 'magit' && vim.mode =~ /^(?!SearchInProgressMode|CommandlineInProgress).*$/"
+  },
+
+  // Easy navigation in quick open/QuickPick
+  {
+    "key": "ctrl+n",
+    "command": "workbench.action.quickOpenSelectNext",
+    "when": "inQuickOpen"
+  },
+  {
+    "key": "ctrl+p",
+    "command": "workbench.action.quickOpenSelectPrevious",
+    "when": "inQuickOpen"
+  },
+  // Easy navigation in suggestion/intellisense
+  {
+    "key": "ctrl+n",
+    "command": "selectNextSuggestion",
+    "when": "suggestWidgetMultipleSuggestions && suggestWidgetVisible && textInputFocus"
+  },
+  {
+    "key": "ctrl+p",
+    "command": "selectPrevSuggestion",
+    "when": "suggestWidgetMultipleSuggestions && suggestWidgetVisible && textInputFocus"
+  },
+  {
+    "key": "ctrl+n",
+    "command": "-editor.action.scrollDownHover",
+    "when": "editorHoverFocused && suggestWidgetVisible"
+  },
+  {
+    "key": "ctrl+p",
+    "command": "-editor.action.scrollUpHover",
+    "when": "editorHoverFocused && suggestWidgetVisible"
+  },
+  {
+    "key": "ctrl+l",
+    "command": "acceptSelectedSuggestion",
+    "when": "suggestWidgetMultipleSuggestions && suggestWidgetVisible && textInputFocus"
+  },
+  // Easy navigation in parameter hint (i.e. traverse the hints when there's multiple overload for one method)
+  {
+    "key": "ctrl+n",
+    "command": "showNextParameterHint",
+    "when": "editorFocus && parameterHintsMultipleSignatures && parameterHintsVisible"
+  },
+  {
+    "key": "ctrl+p",
+    "command": "showPrevParameterHint",
+    "when": "editorFocus && parameterHintsMultipleSignatures && parameterHintsVisible"
+  },
+  // Easy navigation in code action
+  {
+    "key": "ctrl+n",
+    "command": "selectNextCodeAction",
+    "when": "codeActionMenuVisible"
+  },
+  {
+    "key": "ctrl+p",
+    "command": "selectPrevCodeAction",
+    "when": "codeActionMenuVisible"
+  },
+  {
+    "key": "ctrl+l",
+    "command": "acceptSelectedCodeAction",
+    "when": "codeActionMenuVisible"
+  },
+
+  // Add ctrl+h/l to navigate in file browser
+  {
+    "key": "ctrl+h",
+    "command": "file-browser.stepOut",
+    "when": "inFileBrowser"
+  },
+  {
+    "key": "ctrl+l",
+    "command": "file-browser.stepIn",
+    "when": "inFileBrowser"
+  },
+  {
+    "key": "ctrl+j",
+    "command": "-workbench.action.togglePanel"
+  },
+  {
+    "key": "tab",
+    "command": "-acceptSelectedSuggestion",
+    "when": "suggestWidgetHasFocusedSuggestion && suggestWidgetVisible && textInputFocus"
+  },
+  // Jupyter Notebook Vim Keybindings
+  {
+    "key": "j",
+    "command": "notebook.focusNextEditor",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "k",
+    "command": "notebook.focusPreviousEditor",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "ctrl+j",
+    "command": "notebook.focusNextEditor",
+    "when": "notebookEditorFocused && vim.mode != 'Insert'"
+  },
+  {
+    "key": "ctrl+k",
+    "command": "notebook.focusPreviousEditor",
+    "when": "notebookEditorFocused && vim.mode != 'Insert'"
+  },
+  // Cell Execution
+  {
+    "key": "shift+enter",
+    "command": "notebook.cell.execute",
+    "when": "notebookCellListFocused && notebookCellType == 'code'"
+  },
+  {
+    "key": "ctrl+enter",
+    "command": "notebook.cell.executeAndFocusContainer",
+    "when": "notebookCellListFocused && notebookCellType == 'code'"
+  },
+  // Cell Creation and Deletion
+  {
+    "key": "a",
+    "command": "notebook.cell.insertCodeCellAbove",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "b",
+    "command": "notebook.cell.insertCodeCellBelow",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "shift+a",
+    "command": "notebook.cell.insertMarkdownCellAbove",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "shift+b",
+    "command": "notebook.cell.insertMarkdownCellBelow",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "d d",
+    "command": "notebook.cell.delete",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  // Cell Selection and Movement
+  {
+    "key": "shift+j",
+    "command": "notebook.cell.moveDown",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "shift+k",
+    "command": "notebook.cell.moveUp",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  // Clear Output
+  {
+    "key": "c o",
+    "command": "notebook.cell.clearOutputs",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "c a",
+    "command": "notebook.clearAllCellsOutputs",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  // Focus Management
+  {
+    "key": "escape",
+    "command": "notebook.cell.focusInOutput",
+    "when": "notebookCellHasOutputs && notebookEditorFocused && vim.mode == 'Normal'"
+  },
+  {
+    "key": "escape",
+    "command": "notebook.cell.focusOutOutput",
+    "when": "notebookCellOutputFocused"
+  },
+  // Enter edit mode from cell navigation
+  {
+    "key": "i",
+    "command": "notebook.cell.edit",
+    "when": "notebookCellListFocused && !inputFocus"
+  },
+  {
+    "key": "enter",
+    "command": "notebook.cell.edit",
+    "when": "notebookCellListFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  // Exit edit mode to cell navigation
+  {
+    "key": "ctrl+escape",
+    "command": "notebook.cell.quitEdit",
+    "when": "notebookEditorFocused && inputFocus"
+  },
+  // Jupyter specific - restart kernel
+  {
+    "key": "0 0",
+    "command": "jupyter.restartkernel",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  },
+  {
+    "key": "q q",
+    "command": "jupyter.interruptkernel",
+    "when": "notebookEditorFocused && !inputFocus && vim.mode == 'Normal'"
+  }
+]
