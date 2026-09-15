@@ -1,0 +1,10 @@
+tmux-continuum
+tmux-fzf
+tmux-onedark-theme
+tmux-resurrect
+tmux-sensible
+tmux-sessionx
+tmux-thumbs
+tmux-yank
+tpm
+vim-tmux-navigator

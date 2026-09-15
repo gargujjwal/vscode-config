@@ -1,0 +1,37 @@
+# class                 border  bground text    indicator child_border
+client.focused          #83CAFA #51A2DA #FFFFFF #83CAFA   #51A2DA
+client.focused_inactive #8C8C8C #4C4C4C #FFFFFF #4C4C4C   #8C8C8C
+client.unfocused        #4C4C4C #222222 #888888 #292D2E   #222222
+client.urgent           #EC69A0 #DB3279 #FFFFFF #DB3279   #DB3279
+client.placeholder      #000000 #0C0C0C #FFFFFF #000000   #0C0C0C
+
+client.background       #FFFFFF
+
+# Start i3bar to display a workspace bar (plus the system information i3status
+# finds out, if available)
+# bar {
+#   colors {
+#     background #000000
+#       statusline #FFFFFF
+#       separator  #666666
+#
+#       focused_workspace  #83CAFA #51A2DA #FFFFFF
+#       active_workspace   #3C6EB4 #294172 #FFFFFF
+#       inactive_workspace #8C8C8C #4C4C4C #888888
+#       urgent_workspace   #EC69A0 #DB3279 #FFFFFF
+#       binding_mode       #b691d3 #A07CBC #FFFFFF
+#   }
+#   status_command i3status
+#     position top
+# }
+
+
+# Remove borders and title bars
+default_border none
+new_window pixel 1
+new_float pixel 1
+
+# Set gaps between windows
+gaps inner 10
+gaps outer 0
+# smart_gaps on

@@ -1,0 +1,280 @@
+[user]
+  name = Ujjwal Garg
+  email = garg.ujjwal04@gmail.com
+
+[core]
+  editor = 'nvim -c set ft=gitcommit'
+  pager = less -FMRiX
+  autocrlf = input          # Convert CRLF to LF on commit, but not on checkout (Linux/Mac)
+  # autocrlf = true         # Uncomment for Windows
+  filemode = true
+  ignorecase = false
+  precomposeunicode = false
+  quotepath = false         # Don't escape non-ASCII characters in filenames
+  excludesfile = ~/.gitignore_global
+  attributesfile = ~/.gitattributes_global
+
+[init]
+  defaultBranch = main      # Use 'main' instead of 'master' for new repositories
+
+[pull]
+  rebase = true             # Always rebase when pulling to maintain linear history
+  ff = only                 # Only allow fast-forward merges on pull
+
+[push]
+  default = simple          # Push current branch to upstream with same name
+  autoSetupRemote = true    # Automatically set up remote tracking
+  followTags = true         # Push annotated tags along with commits
+
+[fetch]
+  prune = true              # Automatically prune deleted remote branches
+  pruneTags = true          # Automatically prune deleted remote tags
+
+[merge]
+  tool = nvim               # Use neovim for merge conflicts
+  conflictstyle = diff3     # Show original, ours, and theirs in conflicts
+  ff = false                # Always create merge commit for merges
+
+[rebase]
+  autoStash = true          # Automatically stash changes before rebase
+  autoSquash = true         # Automatically squash commits marked with squash/fixup
+
+[branch]
+  autoSetupMerge = always   # Set up tracking for new branches
+  autoSetupRebase = always  # Set up rebase for new branches
+
+[status]
+  showUntrackedFiles = all  # Show untracked files and directories
+
+[diff]
+  algorithm = patience      # Better diff algorithm
+  renames = copies         # Detect renames and copies
+  mnemonicPrefix = true    # Use mnemonic prefixes (i)ndex, (w)ork tree, (c)ommit, (o)bject
+  colorMoved = default     # Highlight moved lines in diffs
+  tool = nvim              # Use neovim for diff viewing
+
+[difftool]
+  prompt = false           # Don't prompt before launching difftool
+
+[mergetool]
+  prompt = false           # Don't prompt before launching mergetool
+  keepBackup = false       # Don't keep .orig files after merge
+
+[rerere]
+  enabled = true           # Remember how you resolved merge conflicts
+  autoUpdate = true        # Stage resolved conflicts automatically
+
+[help]
+  autoCorrect = 1          # Automatically correct typos (wait 0.1 seconds)
+
+[color]
+  ui = auto                # Enable colors for supported commands
+
+[color "branch"]
+  current = yellow reverse
+  local = yellow
+  remote = green
+
+[color "diff"]
+  meta = yellow bold
+  frag = magenta bold
+  old = red bold
+  new = green bold
+  whitespace = red reverse
+
+[color "status"]
+  added = yellow
+  changed = green
+  untracked = cyan
+
+[color "grep"]
+  filename = magenta
+  linenumber = green
+  match = red bold
+
+# ============================================================================
+# Aliases - Basic Commands
+# ============================================================================
+[alias]
+    # Status and info
+  st = status
+  s = status --short --branch
+
+    # Add and commit
+  a = add
+  aa = add --all
+  ap = add --patch          # Interactive staging
+
+    # Commit
+  c = commit
+  cm = commit -m
+  ca = commit --amend
+  can = commit --amend --no-edit
+
+    # Checkout and branch
+  co = checkout
+  cob = checkout -b         # Create and checkout new branch
+  sw = switch               # Git 2.23+ alternative to checkout
+  swc = switch -c           # Create and switch to new branch
+
+    # Branch operations
+  b = branch
+  ba = branch -a            # Show all branches
+  bd = branch -d            # Delete branch
+  bdf = branch -D           # Force delete branch
+  bm = branch --merged      # Show merged branches
+  bnm = branch --no-merged  # Show unmerged branches
+
+    # Remote operations
+  f = fetch
+  fa = fetch --all
+  p = push
+  pf = push --force-with-lease  # Safer force push
+  pu = push -u origin       # Push and set upstream
+  pl = pull
+  pla = pull --all
+
+    # Merge and rebase
+  m = merge
+  rb = rebase
+  rbi = rebase --interactive
+  rbc = rebase --continue
+  rba = rebase --abort
+
+    # Diff
+  d = diff
+  dc = diff --cached        # Diff staged changes
+  ds = diff --stat          # Diff statistics
+  dn = diff --name-only     # Show only file names
+
+    # Log aliases
+  l = log --oneline --graph --decorate -10
+  la = log --oneline --graph --decorate --all -10
+  ll = log --graph --pretty=format:'%C(yellow)%h%C(reset) - %C(blue)%an%C(reset) %C(green)(%cr)%C(reset) %s %C(magenta)%d%C(reset)' -10
+  lol = log --oneline --graph --decorate
+  lola = log --oneline --graph --decorate --all
+  lg = log --graph --pretty=format:'%C(red)%h%C(reset) -%C(yellow)%d%C(reset) %s %C(green)(%cr) %C(bold blue)<%an>%C(reset)' --abbrev-commit
+
+    # Show
+  sh = show
+  shs = show --stat
+
+    # Stash
+  st = stash
+  stp = stash pop
+  stl = stash list
+  sts = stash show -p
+
+# ============================================================================
+# Aliases - Advanced Operations
+# ============================================================================
+[alias]
+    # Undo operations
+  unstage = restore --staged    # Unstage files (Git 2.23+)
+  uncommit = reset --soft HEAD~1  # Undo last commit, keep changes staged
+  nuke = reset --hard HEAD      # Discard all local changes
+  wipe = !git add -A && git commit -qm 'WIPE SAVEPOINT' && git reset HEAD~1 --hard  # Temporary commit before reset
+
+    # Find and search
+  grep = grep -Ii
+  find = !git ls-files | grep -i
+  aliases = !git config --get-regexp ^alias\\. | sed -e s/^alias\\.// -e s/\\ /\\ =\\ /  # List all aliases
+
+    # Information
+  whoami = !echo "$(git config user.name) <$(git config user.email)>"
+  branches = for-each-ref --sort=-committerdate --format='%(HEAD) %(color:yellow)%(refname:short)%(color:reset) - %(color:red)%(objectname:short)%(color:reset) - %(contents:subject) - %(authorname) (%(color:green)%(committerdate:relative)%(color:reset))'
+  tags = tag -l --sort=-version:refname
+
+    # Maintenance
+  cleanup = !git branch --merged | grep -v '\\*\\|main\\|master\\|develop' | xargs -n 1 git branch -d  # Delete merged branches
+  prune-branches = !git remote prune origin && git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -D  # Prune tracking branches
+
+    # Working with remotes
+  remotes = remote -v
+  upstream = !git branch --set-upstream-to=origin/$(git symbolic-ref --short HEAD)
+
+    # Quick operations
+  save = !git add -A && git commit -m 'SAVEPOINT'  # Quick save all changes
+  undo = reset HEAD~1 --mixed     # Undo last commit, keep changes in working dir
+  amend = commit --amend --no-edit  # Quick amend without changing message
+
+    # File operations
+  ignored = !git ls-files -v | grep "^[[:lower:]]"  # Show ignored files
+  assume = update-index --assume-unchanged
+  unassume = update-index --no-assume-unchanged
+  assumed = !git ls-files -v | grep "^[[:lower:]]" | awk '{print $2}'
+
+    # Statistics and analysis
+  stats = !git shortlog -sn --all --no-merges    # Contributor statistics
+  effort = !git log --oneline --all | wc -l      # Total commits
+  activity = !git for-each-ref --sort=-committerdate refs/heads/ --format='%(committerdate:short) %(refname:short)'
+
+    # Experimental and utility
+  zip = !git archive --format zip --output ./$(basename $(pwd)).zip HEAD  # Create zip of current HEAD
+  serve = !git daemon --reuseaddr --verbose --base-path=. --export-all ./.git  # Serve repo via git://
+
+# ============================================================================
+# URL Shortcuts
+# ============================================================================
+[url "git@github.com:"]
+  insteadOf = gh:
+  insteadOf = github:
+
+[url "git@gitlab.com:"]
+  insteadOf = gl:
+  insteadOf = gitlab:
+
+[url "git@bitbucket.org:"]
+  insteadOf = bb:
+  insteadOf = bitbucket:
+
+# ============================================================================
+# Signing (uncomment and configure if using GPG)
+# ============================================================================
+# [commit]
+#     gpgsign = true         # Sign all commits
+# 
+# [tag]
+#     gpgsign = true         # Sign all tags
+
+# ============================================================================
+# Advanced Configuration
+# ============================================================================
+[advice]
+  pushUpdateRejected = false    # Don't show push rejection advice
+  statusHints = false           # Don't show status hints
+  commitBeforeMerge = false     # Don't show commit before merge advice
+  resolveConflict = false       # Don't show resolve conflict advice
+  implicitIdentity = false      # Don't warn about missing user info
+  detachedHead = false          # Don't warn about detached HEAD
+
+[apply]
+  whitespace = fix              # Fix whitespace errors when applying patches
+
+[blame]
+  coloring = repeatedLines      # Color repeated lines in blame
+
+[clean]
+  requireForce = false          # Don't require -f for git clean
+
+[credential]
+  helper = cache --timeout=3600 # Cache credentials for 1 hour
+
+[grep]
+  lineNumber = true             # Show line numbers in grep
+  extendedRegexp = true         # Use extended regex in grep
+
+[log]
+  date = relative               # Use relative dates in log
+  decorate = short              # Show short ref names in log
+
+[submodule]
+  recurse = true                # Recurse into submodules for most commands
+
+[versionsort]
+  suffix = -pre                 # Sort pre-release versions correctly
+  suffix = .pre
+  suffix = -beta
+  suffix = .beta
+  suffix = -rc
+  suffix = .rc
